@@ -83,7 +83,7 @@ An IoT-based predictive maintenance solution designed to monitor conveyor belt c
 
 **Tech Stack:** ESP32, MPU6050, React, Node.js, Python
 
-🔗 **Repository:** [BeltGuard AI](YOUR_BELTGUARD_REPOSITORY_LINK)
+🔗 **Repository:** [BeltGuard AI](https://github.com/Samyuktha234/BeltGuardAI.git)
 
 ---
 
@@ -102,13 +102,13 @@ A privacy-focused chat analysis application featuring two independent analysis m
 
 **Tech Stack:** Python, Flask, JavaScript, HTML, CSS, Chart.js
 
-🔗 **Repository:** [AURA](YOUR_AURA_REPOSITORY_LINK)
+🔗 **Repository:** [AURA](https://github.com/Samyuktha234/aura.git)
 
 ---
 
 ## 🏆 Hackathons & Innovation
 
-- Participated in Smart India Hackathon (SIH) and collaborative problem-solving activities.
+- Participated in Smart India Hackathon (SIH) , other National Level Hackthons and collaborative problem-solving activities.
 - Worked on industry-oriented problem statements.
 - Explored practical applications of AI, IoT, and software development.
 - Interested in innovation, teamwork, prototyping, and building solutions to real-world challenges.
@@ -131,11 +131,11 @@ A privacy-focused chat analysis application featuring two independent analysis m
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Samyuktha234&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Samyuktha234&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=Samyuktha234&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -145,7 +145,7 @@ I'm always interested in connecting with developers, learning from the community
 
 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/samyuktha-s-266507380/)
 
-🐙 **GitHub:** [Explore my repositories](https://github.com/YOUR_USERNAME)
+🐙 **GitHub:** [Explore my repositories](https://github.com/Samyuktha234)
 
 ---
 
